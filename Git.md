@@ -11,3 +11,14 @@ git commit -m <message>
 git rebase -i HEAD~<number of commits>
 
 git push -f
+
+## Remove local remote branch (remote branches that have since been deleted from the server)
+
+git remote prune origin --dry-run
+
+git remote prune origin
+
+# delete local branches except master
+
+git branch | egrep -v "(master|\*)" | xargs git branch -D
+
