@@ -20,5 +20,5 @@ git remote prune origin
 
 # delete local branches except master
 
-git branch | egrep -v "(master|\*)" | xargs git branch -D
+git branch | egrep -v "(master|\\*)" | xargs git branch -D
 
