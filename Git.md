@@ -18,11 +18,21 @@
 
 `git remote prune origin`
 
-# delete local branches except master
+# delete merged branches except master
 
-`git branch | egrep -v "(master|\*)" | xargs git branch -D`
+`git branch --merged | egrep -v ^[*] | egrep -v master$ | xargs -r git branch -d`
 
 # Reverse specific files to previous commit
 `git checkout <commit hash> -- file1/to/restore file2/to/restore`
 
 `git checkout <commit hash>~<number of commits to rollback> -- file1/to/restore file2/to/restore`
+
+# Add an alias for git
+`%UserProfile%\.gitconfig`
+
+**[alias]**
+
+   `cm = !sh -c 'git fetch && git checkout master && git pull'`
+
+   `rm-merged = !sh -c '(git branch --merged | egrep -v ^[*] | egrep -v master$ | xargs -r git branch -d) && git remote prune origin'`
+
