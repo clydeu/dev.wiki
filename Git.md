@@ -12,6 +12,9 @@
 
 `git push -f`
 
+## Recover deleted files
+`git checkout <deleting_commit>^ -- <file_path>`
+
 ## Remove local remote branch (remote branches that have since been deleted from the server)
 
 `git remote prune origin --dry-run`
