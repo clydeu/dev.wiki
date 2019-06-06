@@ -13,7 +13,7 @@ Pre-Requisites:
     * `nuget install OpenCover`
     * `nuget install ReportGenerator`
 
-* Install dotnet-testx tool
+* Install [dotnet testx](https://github.com/duanemck/dotnet-testx) 
 
     `dotnet tool install --global dotnet-testx`
 
@@ -27,3 +27,7 @@ Pre-Requisites:
 1. Run `dotnet testx --html --browser`.
 1. Or if need to run multiple tests, `dotnet testx --html --browser --discover-projects *tests.csproj` in the solution folder.
 1. Optionally, `dotnet watch testx --html` can be used to watch test file changes.
+
+
+For UI coverage:
+https://github.com/ppumkin/PrestoCoverage
