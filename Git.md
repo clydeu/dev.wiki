@@ -30,6 +30,8 @@
 
 `git checkout <commit hash>~<number of commits to rollback> -- file1/to/restore file2/to/restore`
 
+`git checkout HEAD~<number of commits to rollback> -- file1/to/restore`
+
 # Add an alias for git
 `%UserProfile%\.gitconfig`
 
