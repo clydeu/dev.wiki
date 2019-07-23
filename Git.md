@@ -65,3 +65,6 @@ if [ $? -ne 0 ]; then
   exit 1
 fi
 ```
+
+# Make rebase the default pull
+`git config --global pull.rebase true`
