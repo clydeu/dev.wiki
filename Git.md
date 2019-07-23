@@ -41,3 +41,27 @@
 
    `rm-merged = !sh -c '(git branch --merged | egrep -v ^[*] | egrep -v master$ | xargs -r git branch -d) && git remote prune origin'`
 
+# Git hooks
+* Use git hooks to run some scripts before actually committing.
+
+https://githooks.com/
+
+#### Example pre-commit script
+
+```
+#!/bin/sh
+
+set -v
+
+npm run lint-src-fix
+if [ $? -ne 0 ]; then
+  exit 1
+fi
+
+git add -u
+
+--verbose
+if [ $? -ne 0 ]; then
+  exit 1
+fi
+```
