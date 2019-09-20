@@ -5,3 +5,6 @@ Custom action conditions.
 
 Installing service:
 * https://codeblog.vurdalakov.net/2013/06/wix-how-to-install-and-start-windows-service.html
+
+Creating Event source:
+* https://stackoverflow.com/questions/12433883/how-to-create-a-net-event-log-source-using-wix
