@@ -39,7 +39,7 @@
 
    `cm = !sh -c 'git fetch && git checkout master && git pull'`
 
-   `rm-merged = ! "git branch --merged | egrep -v ^[*] | egrep -v master$ | xargs -r git branch -D && git remote prune origin && git for-each-ref --format '%(refname:short) %(upstream:track)' | awk '$2 == \"[gone]\" {print $1}' | xargs git branch -D"`
+   `gone = ! "git branch --merged | egrep -v ^[*] | egrep -v master$ | xargs -r git branch -D && git remote prune origin && git for-each-ref --format '%(refname:short) %(upstream:track)' | awk '$2 == \"[gone]\" {print $1}' | xargs git branch -D"`
 
 # Git hooks
 * Use git hooks to run some scripts before actually committing.
